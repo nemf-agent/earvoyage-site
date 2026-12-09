@@ -19,7 +19,7 @@ text-decoration:none;margin:8px 8px 0 0}.btn.alt{background:none;color:var(--tex
 ol{padding-left:22px;color:var(--muted)}li{padding:4px 0}.lock{color:var(--muted)}footer{color:var(--muted);font-size:13px;
 text-align:center;padding:32px 16px}
 </style></head><body><header><span class="mark">&#127911;</span><b>EarVoyage</b></header>
-<main><h1>Privacy Policy</h1><p class="meta">Last updated December 6, 2026</p>
+<main><h1>Privacy Policy</h1><p class="meta">Last updated December 9, 2026</p>
 <p>This policy explains what the EarVoyage apps and earvoyage.com collect, how we use it, who we share it with, and how to
 delete it. EarVoyage is run by Exoself Systems ("we"). Questions or requests:
 <a href="mailto:support@earvoyage.com">support@earvoyage.com</a>.</p>
@@ -27,17 +27,19 @@ delete it. EarVoyage is run by Exoself Systems ("we"). Questions or requests:
 <li><b>Account:</b> an account ID; your email address if you sign in with email, Google, or Apple; and your sign-in provider.</li>
 <li><b>Listening and app activity:</b> episodes played, progress, follows, unlocks, searches, taps on stories, settings,
 and reviews you post or report.</li>
-<li><b>Purchases:</b> coin purchases and their status, from Apple, Google, and RevenueCat. We never see your card
-details.</li>
+<li><b>Purchases:</b> coin purchases and their status, from Apple, Google, and RevenueCat. If you buy coins on our
+website, Stripe takes the payment and sends us your email address, your name and billing address, what you bought, and
+the amount. We keep the email address, what you bought, the amount, and your billing country and state. We never see your
+card details.</li>
 <li><b>Device:</b> an install ID, app version, platform, time zone, country, and, through the SDKs below, the
 advertising ID and other device identifiers, IP address, approximate location derived from it,
 device language, model, and connection type. Earlier test builds may also send a push notification token;
 the launch apps do not register for push notifications.</li>
 <li><b>Support:</b> support emails and messages, and any other information you send us for help, or voluntarily send an ad partner when reporting an ad.</li>
 <li><b>Diagnostics:</b> crash reports, performance data, and other technical diagnostics about how the apps run on your device.</li>
-<li><b>Ad measurement:</b> the ad you came from (including Meta's click ID), the pages and stories you visit, your
-listening milestones, installs and app opens, and purchases, as described under "Meta, to measure and improve our
-ads".</li></ul>
+<li><b>Ad measurement:</b> the ad you came from (including Meta's click ID and browser ID), the pages and stories you
+visit, your listening milestones, installs and app opens, and purchases, including, for a purchase on our website, the
+email address you paid with in hashed form, as described under "Meta, to measure and improve our ads".</li></ul>
 <p>We do not collect precise location, contacts, photos, microphone audio, or health data.</p>
 <h2>How we use it</h2><p>To run the service (sign-in, playback, unlocks, purchases, downloads), recommend stories, send
 account emails, marketing emails (including the weekly digest and win-back messages), and in-app messages,
@@ -47,7 +49,7 @@ purchase activity is analyzed by AI models through OpenRouter and its model prov
 does not include your account ID, email, reviews or search text. AI recommendations are off by default. You can turn them
 off in Profile at any time; recommendations remain available without AI.</p>
 <h2>Who we share it with</h2><p>Service providers that process data for us: Supabase (sign-in), RevenueCat (purchases),
-Amplitude (analytics), MoEngage (in-app messages and email), AppsFlyer (install attribution),
+Stripe (payments on our website), Resend (sign-in and receipt emails), Amplitude (analytics), MoEngage (in-app messages and email), AppsFlyer (install attribution),
 OpenRouter and its model providers (recommendations), Render and Cloudflare (hosting
 and storage), Sentry (crash and error reports), and Google Workspace (support email). Advertising partners, which use data for their own purposes as well:
 Unity LevelPlay, Unity Ads, and the ad networks it works with (ads); and Meta (Facebook and Instagram), to measure and
@@ -59,19 +61,33 @@ people likely to enjoy EarVoyage. This can include:</p><ul>
 <li><b>Listening milestones:</b> for example, that an episode started playing, how long you listened (such as 30
 seconds, or a whole episode), and which episode you reached.</li>
 <li><b>Installs and app opens:</b> that you installed or opened the app.</li>
-<li><b>Purchases:</b> that you bought coins or a subscription, with the amount and currency.</li></ul>
+<li><b>Purchases:</b> that you bought coins or a subscription, with the amount and currency and, for a purchase on our
+website, the story page you bought from and an order number.</li></ul>
 <p>These go with the ID of the ad click that brought you, when there is one, and with your browser or device type. From
-our web pages: your browser's user agent (the text that names your browser and device), but not your IP address. For
+our web pages: your browser's user agent (the text that names your browser and device) and Meta's browser ID if your
+browser has one, but not your IP address. For
 the Android app, our servers send it, and only for an install that came from a Meta ad: an ID we create at random for
 that install, the install details Meta passed to the app from its ad, the app's name and version, and your Android
-version, but not your advertising ID or IP address. The app has no Meta software in it. We never send your name, email,
-phone number, account ID, reviews or searches.
-Meta uses this under its own terms and may also use it to improve its ad products. Under some US state laws this counts
+version, but not your advertising ID or IP address. The app has no Meta software in it.</p>
+<p><b>Your email address, hashed, for purchases on our website.</b> When you buy coins on our website, we also send Meta
+the email address you paid with in hashed form: a fixed-length code computed from the address (SHA-256), not the address
+itself. Meta can match the code only to an account that already uses the same email address, and uses the match to tell
+which ad led to the purchase. Meta's terms say that it uses such codes for matching only and deletes them after matching.
+We do this only for purchases on our website, never for purchases in the apps, and never if you have opted out (see Your
+choices).</p>
+<p>We never send Meta your email address in readable form, your name, phone number, postal address, card details, account
+ID, reviews or searches.
+Meta uses what we send under its own terms and may also use it to improve its ad products. Under some US state laws this counts
 as "sharing" for targeted advertising. You can stop it at any time (see Your choices).</p><p>Unity LevelPlay, Unity Ads and the ad networks they work with receive device identifiers including the advertising ID, ad activity, purchase history, IP address and approximate
 location, diagnostics and performance data, device details such as language, model and connection type, and our account ID
 for rewards. They use this data to provide and personalize ads, measure performance, analyze use of their services, and prevent fraud. If you report an ad, the ad partner
 may also receive the support information you choose to provide. We do not sell your email address.
 We may disclose data when the law requires it.</p>
+<p><b>Stripe, for payments on our website.</b> When you buy coins on our website, you pay on Stripe's checkout page, not
+ours. Stripe collects your payment details, email address, name, billing address, and information about your device and
+browser. It uses them to take the payment and, for its own purposes, to prevent fraud and to run and improve its
+services, as the <a href="https://stripe.com/privacy">Stripe Privacy Policy</a> describes. Stripe tells us whether you
+paid. We never receive your card number.</p>
 <p><b>Apple and Google, for refund reviews.</b> If you ask Apple for a refund, or dispute a Google Play charge, we may send
 the store whether the purchase was delivered, how much of it you used, whether free episodes were available, and our refund
 recommendation. We send this to Apple only if you agreed when you bought (see <a href="/terms#refund-requests">"Refund
@@ -85,13 +101,18 @@ for ads or analytics.</p>
 your device settings and, on iPhone, decline tracking when asked.
 On the web, use
 <a href="https://api.earvoyage.com/privacy/do-not-sell">Do Not Sell or Share My Personal Information</a> on that browser;
-we also honour the Global Privacy Control signal. Push notifications are not offered in the launch apps.
+we also honour the Global Privacy Control signal. With either one set before you pay on our website, we send Meta nothing
+about that purchase, your hashed email address included; set afterwards, it stops anything we have not yet sent. Push notifications are not offered in the launch apps.
 To access or correct your data, email us.</p>
 <h2>Keeping and deleting data</h2><p>We keep your data while your account is active. Delete your account in the app (Profile,
 Delete account) or by emailing us from the address you signed in with (see
 <a href="/delete-account">earvoyage.com/delete-account</a>). The account is deactivated at once and its data is deleted or
 de-identified within 30 days. We keep purchase and coin records needed for accounting and fraud prevention without your name
-or email. Other records are kept for limited periods: analytics events up to 400 days, recommendation logs 90 days. Our partners keep data
+or email. If you buy coins on our website, we keep the email address you paid with on the order, so that signing in to the app
+with that address finds your coins. It is removed when the account that received the coins is deleted; to remove it from
+an order you never added to an account, email us. What we hold to report a website purchase to Meta (the ad's click ID
+and your browser's user agent) is deleted when the purchase is reported, and within 10 days in any case.
+Other records are kept for limited periods: analytics events up to 400 days, recommendation logs 90 days. Our partners keep data
 under their own policies.</p>
 <h2>Security</h2><p>Data travels over encrypted connections (HTTPS), and access to our systems is limited to the staff who
 need it.</p>
